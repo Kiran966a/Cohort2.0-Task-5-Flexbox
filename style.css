@@ -1,0 +1,112 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+
+}
+#main{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-start;
+    padding: 20px 60px;
+    background-color: #fadddd;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.card{
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff0f0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 15px;
+    border-radius: 15px;
+    transition:transform 0.4s ease;
+    transition:box-shadow 0.4s ease; 
+}
+.card:hover{
+    transform: translateY(-8px) scale(1.03); 
+    box-shadow: 0 12px 20px rgba(170, 77, 77, 0.3);
+}
+.card img{
+    height: 200px;
+    width: 200px;
+    border-radius: 10%;
+    object-fit: cover;
+    border: 2px solid #ff9999;
+    transition:transform 0.4s ease;
+    transition:box-shadow 0.4s ease;
+}
+.card:hover img{
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(255,77,77,0.3);
+}
+.card-title {
+    color: #b30000;
+    margin: 10px 0 5px;
+    text-align: center;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+.card p {
+    text-align: center;
+    margin: 10px 0;
+    font-size: 14px;
+}
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    justify-content: center;
+}
+.buttons #btn1 {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    min-width: 80px;
+    transition: all 0.4s ease;
+}
+.buttons #btn1:hover {
+    background: #cc0000;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+.buttons #btn2 {
+    background: white;
+    color: #ff4d4d;
+    border: 2px solid #ff4d4d;
+    padding: 8px 15px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.4s ease;
+}
+.buttons #btn2:hover {
+    background: #ff4d4d;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+.buttons #btn2 i {
+    font-size: 16px;
+    transition: transform 0.3s ease;
+}
+.buttons #btn2:hover i{
+    transform: scale(1.2); 
+}
